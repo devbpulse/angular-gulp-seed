@@ -22,10 +22,13 @@ sure, gulp is cool, and many programmers actually prefer to use it to build thei
 
 ### installation
 ----------------
-* "npm install"
-* "bower install"
-* "gulp default"
-* start a webserver of your favorite flavor and point it to ./dist
+```
+$ npm install -g gulp
+$ npm install
+$ gulp
+``` 
+
+start a webserver of your favorite flavor and point it to ./dist
 
 ### mentions
 ------------
