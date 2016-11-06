@@ -12,7 +12,7 @@ giving you a project layout to grow into over time. Do note, however, that **thi
 
 ### a fair warning
 ------------------
-sure, gulp is cool, and many programmers actually prefer to use it to build their project. however, for most use cases, i'd actually prefer to go with webpack for a fresh angular app, as it does a much better job at exposing the wiring of your project, while allowing you to easily organize your project after feature context. with that said, however, this seed still provides an excellent backbone for building smaller apps.
+sure, gulp is cool, and many programmers actually prefer to use it to build their project. however, for most use cases, **i'd actually prefer to go with webpack for a fresh angular app, as it does a much better job at exposing the wiring of your project, while allowing you to easily organize your project after feature context** (what? a module manager that's better at handling modules then a task runner - who would have figured, right?). with that said, however, this seed still provides an excellent backbone for building smaller apps.
 
 ### requirements
 ----------------
